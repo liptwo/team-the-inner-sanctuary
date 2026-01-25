@@ -58,8 +58,8 @@ export function Header() {
               asChild
             >
               <a
-                href='../assets/download/app-arm64-v8a-release.apk'
-                download='MoodJournal.apk'
+                href='https://drive.google.com/drive/folders/1Wejv3BWFpkB_DWamFHjc87GiTami-I0n?usp=sharing'
+                // download='MoodJournal.apk'
               >
                 <Download className='w-4 h-4' />
                 Tải APK
@@ -99,7 +99,7 @@ export function Header() {
               </a>
             ))}
             <Button className='gap-2 w-full mt-2' asChild>
-              <a href='/the-santary.apk' download>
+              <a href='https://drive.google.com/drive/folders/1Wejv3BWFpkB_DWamFHjc87GiTami-I0n?usp=sharing'>
                 <Download className='w-4 h-4' />
                 Tải APK
               </a>

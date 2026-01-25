@@ -80,8 +80,8 @@ export function DownloadSection() {
                 asChild
               >
                 <a
-                  href='/assets/download/app-arm64-v8a-release.apk'
-                  download='MoodJournal.apk'
+                  href='https://drive.google.com/drive/folders/1Wejv3BWFpkB_DWamFHjc87GiTami-I0n?usp=sharing'
+                  // download='MoodJournal.apk'
                 >
                   <Download className='w-5 h-5' />
                   Tải file APK
